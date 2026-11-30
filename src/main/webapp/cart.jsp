@@ -46,14 +46,9 @@
                         <td>$${item.product.price}</td>
                         <td>$${item.total}</td>
                         <td>
-                            <form action="${pageContext.request.contextPath}/removeFromCart"
-                                method="post">
-                                <input type="hidden"
-                                    name="productId"
-                                    value="${item.product.id}">
-
-                                <button type="submit">Remove Item</button>
-                            </form>
+                            <a href="${pageContext.request.contextPath}/removeFromCart?productId=${item.product.id}">
+                                Remove Item
+                            </a>
                         </td>        
                     </tr>
                 </c:forEach>

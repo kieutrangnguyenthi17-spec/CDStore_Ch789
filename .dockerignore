@@ -1,0 +1,9 @@
+.git/
+.github/
+.vscode/
+.idea/
+*.iml
+.DS_Store
+*.log
+.env
+.env.*

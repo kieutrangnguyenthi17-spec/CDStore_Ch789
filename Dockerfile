@@ -15,7 +15,7 @@ FROM tomcat:9.0.123-jdk21-temurin-noble
 RUN rm -rf /usr/local/tomcat/webapps/ROOT
 
 # Đưa ứng dụng vào Tomcat
-COPY --from=build /app/target/CDStore-1.0.war /usr/local/tomcat/webapps/ROOT.war
+COPY --from=build /app/target/CDStore_Ch789-1.0.war /usr/local/tomcat/webapps/ROOT.war
 
 # Cổng Render
 EXPOSE 10000

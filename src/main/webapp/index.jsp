@@ -36,7 +36,7 @@
                             <form action="${pageContext.request.contextPath}/addToCart" method="post">
                                 <input type="hidden"   
                                        name="productId"
-                                       value="${product.id}">
+                                       value="<c:out value='${product.id}'/>">
                                 <button type="submit">Add To Cart</button>
                             </form>
                         </td>
